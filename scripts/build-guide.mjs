@@ -189,6 +189,8 @@ footer{border-top:1px solid var(--line);padding:22px clamp(16px,4vw,48px) 40px;c
   cats.forEach(function (d) { io.observe(d); });
 })();
 </script>
+<script>/* privacy-friendly stats: no cookies, no IP stored. ?nostats once = this device is never counted */
+(function(){try{if(/[?&]nostats\\b/.test(location.search))localStorage.setItem('vg-nostats','1');if(localStorage.getItem('vg-nostats'))return}catch(e){}if(!/^https?:$/.test(location.protocol)||/^(localhost|127\\.)/.test(location.hostname))return;var d=JSON.stringify({p:location.pathname,r:document.referrer,w:screen.width});if(navigator.sendBeacon)navigator.sendBeacon('/s.php',d);else fetch('/s.php',{method:'POST',body:d,keepalive:true})})();</script>
 </body>
 </html>
 `;
