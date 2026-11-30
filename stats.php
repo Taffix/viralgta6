@@ -12,8 +12,8 @@ $rows = []; $tot = ['views' => 0, 'vis' => 0]; $pages = []; $src = []; $dev = []
 for ($i = $days - 1; $i >= 0; $i--) {
   $day = date('Y-m-d', strtotime("-$i day"));
   $d = is_file("$dir/day-$day.json") ? (json_decode(file_get_contents("$dir/day-$day.json"), true) ?: []) : [];
-  $v = count($d['v'] ?? []); $views = $d['views'] ?? 0;
-  $rows[] = ['day' => $day, 'vis' => $v, 'views' => $views];
+  $v = $d['vc'] ?? count($d['v'] ?? []); $views = $d['views'] ?? 0;
+  $rows[] = ['day' => $day, 'vis' => $v, 'views' => $views, 'est' => $d['est'] ?? ''];
   $tot['views'] += $views; $tot['vis'] += $v;
   foreach ($d['pages'] ?? [] as $n => $c) $pages[$n] = ($pages[$n] ?? 0) + $c;
   foreach ($d['src'] ?? [] as $n => $c) $src[$n] = ($src[$n] ?? 0) + $c;
@@ -34,6 +34,9 @@ h1{font-size:26px}h1 small{font-size:14px;color:var(--dim);font-weight:400;margi
 .chart{background:var(--ink2);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
 .bars{display:flex;align-items:flex-end;gap:3px;height:160px;margin-top:10px}.bars div{flex:1;background:linear-gradient(var(--pink),#7a1a8c);border-radius:3px 3px 0 0;min-height:2px;position:relative}
 .bars div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#000;padding:2px 6px;border-radius:4px;font-size:12px}
+.bars div.logs{background:linear-gradient(#2ff3e0,#1a6f86)}.bars div.awstats{background:repeating-linear-gradient(45deg,#8f7bb5 0 4px,#5b4a85 4px 8px)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;color:var(--dim);font-size:12.5px;margin-top:10px}.k{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}.k.live{background:var(--pink)}.k.logs{background:var(--teal)}.k.awstats{background:#8f7bb5}
+tr.est td{color:var(--muted)}tr.est small{color:var(--dim)}
 .axis{display:flex;justify-content:space-between;color:var(--dim);font-size:12px;margin-top:4px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 .box{background:var(--ink2);border:1px solid var(--line);border-radius:12px;padding:16px}.box h2{font-size:15px;text-transform:uppercase;letter-spacing:.8px;color:var(--teal);margin-bottom:8px}
@@ -50,14 +53,15 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:5px 8px;b
   <div class="tile"><b><?= $tot['views'] ?></b><span>page views (<?= $days ?>d)</span></div>
 </div>
 <div class="chart"><b>Visitors per day</b>
-  <div class="bars"><?php foreach ($rows as $r) echo '<div style="height:' . max(1, round($r['vis'] / $max * 100)) . '%" data-t="' . h($r['day']) . ': ' . $r['vis'] . ' visitors, ' . $r['views'] . ' views"></div>'; ?></div>
+  <div class="bars"><?php foreach ($rows as $r) echo '<div class="' . h($r['est']) . '" style="height:' . max(1, round($r['vis'] / $max * 100)) . '%" data-t="' . h($r['day']) . ': ' . $r['vis'] . ' visitors, ' . $r['views'] . ' views' . ($r['est'] ? ' (estimate)' : '') . '"></div>'; ?></div>
+  <p class="legend"><span class="k live"></span>measured by the counter <span class="k logs"></span>estimate from server logs <span class="k awstats"></span>rough estimate (AWStats totals)</p>
   <div class="axis"><span><?= h($rows[0]['day']) ?></span><span><?= h($today['day']) ?></span></div>
 </div>
 <div class="grid">
   <div class="box"><h2>Pages</h2><ul><?= $bar($pages) ?></ul></div>
   <div class="box"><h2>Where they came from</h2><ul><?= $bar($src) ?></ul></div>
   <div class="box"><h2>Device</h2><ul><?= $bar($dev) ?></ul></div>
-  <div class="box"><h2>Per day</h2><table><tr><th>Day</th><th>Visitors</th><th>Views</th></tr><?php foreach (array_reverse($rows) as $r) if ($r['views']) echo '<tr><td>' . h($r['day']) . '</td><td>' . $r['vis'] . '</td><td>' . $r['views'] . '</td></tr>'; ?></table></div>
+  <div class="box"><h2>Per day</h2><table><tr><th>Day</th><th>Visitors</th><th>Views</th></tr><?php foreach (array_reverse($rows) as $r) if ($r['views']) echo '<tr' . ($r['est'] ? ' class="est"' : '') . '><td>' . h($r['day']) . ($r['est'] ? ' <small>est.</small>' : '') . '</td><td>' . $r['vis'] . '</td><td>' . $r['views'] . '</td></tr>'; ?></table></div>
 </div>
-<p class="note">No cookies and no IP addresses are stored. A visitor is counted once per day (daily changing code), so "visitors over <?= $days ?> days" is the sum of daily visitors. Bots that don't run JavaScript are not counted. Your own devices: open viralgta6.com/?nostats once on each device to exclude it.</p>
+<p class="note">Days before 30 Nov 2026 are estimates: 23-29 Nov from the server logs (your own connection, bots and hack attempts removed), 13-22 Nov from AWStats day totals corrected with the ratio measured on 23-29 Nov (these early days still include some of our own building and testing). Pages, sources and devices only exist from 23 Nov.<br>No cookies and no IP addresses are stored. A visitor is counted once per day (daily changing code), so "visitors over <?= $days ?> days" is the sum of daily visitors. Bots that don't run JavaScript are not counted. Your own devices: open viralgta6.com/?nostats once on each device to exclude it.</p>
 </body></html>
