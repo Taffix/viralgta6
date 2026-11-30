@@ -208,10 +208,6 @@ footer{padding:28px clamp(16px,4vw,48px) 30px;border-top:1px solid var(--line);b
 .f-small{padding-top:16px;border-top:1px solid rgba(59,29,107,.6)}
 .f-small span:last-child{max-width:560px;text-align:right}
 @media (max-width:900px){.f-small span:last-child{text-align:left}}
-.live{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 12px;border-radius:999px;background:rgba(17,6,38,.88);border:1px solid rgba(47,243,224,.45);box-shadow:0 6px 24px rgba(0,0,0,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--cond);font-weight:600;font-size:14px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted)}
-.live[hidden]{display:none}
-.live i{width:8px;height:8px;border-radius:50%;background:#ff3b5c;box-shadow:0 0 8px #ff3b5c}
-.live b{color:#fff;font-weight:700}
 footer .f-own button{text-decoration:underline;color:var(--muted)}
 
 /* ---------- player modal ---------- */
@@ -328,7 +324,6 @@ dialog::backdrop{background:rgba(8,4,16,.86);backdrop-filter:blur(6px)}
   .acts{gap:14px;bottom:22px}
   .acts i{width:46px;height:46px}
 }
-@media (max-width:760px){.live{bottom:auto;top:calc(env(safe-area-inset-top) + 12px);right:12px;padding:6px 11px 6px 10px;font-size:12.5px;z-index:60}}
 /* chrome letters drawn in two layers (shadow + chrome) instead of filter on clipped text: that combination makes text vanish on iPhone */
 .chr{position:relative;color:transparent!important;background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;filter:none!important}
 .chr::before,.chr::after{content:attr(data-t);position:absolute;left:0;top:0;right:-.3em;padding-right:.3em;pointer-events:none}
@@ -596,7 +591,6 @@ body.public .tabbar{grid-template-columns:repeat(4,1fr)}
   <span class="f-own"><button id="exportBtn">Export my videos</button> · <button id="importBtn">import</button><input type="file" id="importFile" accept="application/json" hidden></span>
 </footer>
 
-<div class="live" id="live" hidden><i></i><span><b>1</b> watching now</span></div>
 
 <nav class="tabbar" aria-label="Platform">
   <a class="tb-home" href="/"><svg><use href="#i-all"/></svg>Viral</a>
@@ -1313,16 +1307,6 @@ if (SECRETS) {
   $('.wrap .head p').innerHTML = PG.head;
 }
 Promise.all([loadDaily(), /^https?:$/.test(location.protocol) ? loadPromo() : null]).then(([ok]) => { render(); if (!ok) loadYT(); openFromLink(); });
-})();
-</script>
-<script>
-/* live viewers: real count from live.php (people with the site open in the last minute) */
-(function () {
-  if (!/^https?:$/.test(location.protocol)) return;
-  const el = document.getElementById('live'), b = el.querySelector('b');
-  let id; try { id = sessionStorage.vgid || (sessionStorage.vgid = Math.random().toString(36).slice(2, 12)); } catch { id = Math.random().toString(36).slice(2, 12); }
-  const ping = () => { if (document.hidden) return; fetch('live.php?id=' + id, {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && j.n > 0) { b.textContent = j.n.toLocaleString('en-US'); el.hidden = false; } }).catch(() => {}); };
-  ping(); setInterval(ping, 25000); document.addEventListener('visibilitychange', ping);
 })();
 </script>
 </body>
