@@ -713,6 +713,469 @@
       ],
       "approx": true,
       "place": "Millport"
+    },
+    {
+      "slug": "scarface-motel-ocean-beach",
+      "title": "Scarface motel room",
+      "cat": "weapons",
+      "place": "Ocean Beach",
+      "x": 4799,
+      "y": 3968,
+      "text": "Upstairs room at the Sunlite Motel on Shore Drive. Reward: the Little Friend W-10 silenced SMG, cash and drugs.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        },
+        {
+          "name": "Playday",
+          "url": "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "12-1 PM"
+    },
+    {
+      "slug": "ghost-ship-little-hardin",
+      "title": "Ghost Ship",
+      "cat": "mysteries",
+      "place": "Little Hardin Island",
+      "x": 4267,
+      "y": 1692,
+      "text": "At the St. Lucia lighthouse on the northern tip of Little Hardin Island. Reward: the Cursed Knife.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "After midnight, before dawn"
+    },
+    {
+      "slug": "hyde-island-hunt",
+      "title": "Hyde Island hunt",
+      "cat": "easter-eggs",
+      "place": "Hyde Island",
+      "x": 3114,
+      "y": 719,
+      "text": "A Manhunt/Saw-style hunt on Hyde Island; go alone, by boat down the Moreau River. Reward: Island Poacher FF-50 sniper and cash.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "note": "The cash reward differs between reports ($25,000-$30,000)."
+    },
+    {
+      "slug": "vice-city-portal-tommy",
+      "title": "Vice City portal (Tommy Vercetti)",
+      "cat": "easter-eggs",
+      "place": "Key Lento",
+      "x": 3129,
+      "y": 6221,
+      "text": "Starts at the Badger R&D radio tower in Key Lento, 12 substations, ends at Reactor 2 of the LPL power station in South Vice-Dale County. Reward: Tommy's teal Hawaiian shirt and a motorcycle.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        },
+        {
+          "name": "Playday",
+          "url": "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "7 PM - 6 AM"
+    },
+    {
+      "slug": "marbelle-hotel-silent-hill",
+      "title": "Marbelle Hotel (Silent Hill)",
+      "cat": "easter-eggs",
+      "place": "Crosstown",
+      "x": 3788,
+      "y": 3743,
+      "text": "Boarded-up hotel on NW 8th Street, enter from the back. Safe code 955214: cash, a watch and a collectible card.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "furry-rescue-bayside",
+      "title": "Furry rescue",
+      "cat": "weapons",
+      "place": "Bayside",
+      "x": 3960,
+      "y": 3541,
+      "text": "East of the Jack of Hearts at night: drive the fox furry Chase to a Downtown garage, then the hideout on Starfish Island. Reward: Furry DW-9 SMG or $15,000.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "At night"
+    },
+    {
+      "slug": "pennywise-elevator-ocean-beach",
+      "title": "Pennywise elevator",
+      "cat": "easter-eggs",
+      "place": "Ocean Beach",
+      "x": 4724,
+      "y": 3863,
+      "text": "A Pennywise (It) nod in the elevator of the Haymarket building.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "looney-tunes-tunnel-decor",
+      "title": "Looney Tunes tunnel",
+      "cat": "easter-eggs",
+      "place": "Decor District",
+      "x": 3938,
+      "y": 3189,
+      "text": "A painted Looney Tunes tunnel southeast of the Fufu clothing store.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "robot-doll-warehouse-decor",
+      "title": "Robot doll warehouse",
+      "cat": "collectibles",
+      "place": "Decor District",
+      "x": 4020,
+      "y": 3264,
+      "text": "The pink-lit Vice Noveltease warehouse. Collectible card by the exit desk.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "At night"
+    },
+    {
+      "slug": "spongebob-bus-stop-bluegrass",
+      "title": "SpongeBob bus stop",
+      "cat": "easter-eggs",
+      "place": "Bluegrass",
+      "x": 3039,
+      "y": 4761,
+      "text": "A pineapple bus stop on Cicada Avenue near Bluegrass.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "immortal-man-key-lento",
+      "title": "Immortal Man",
+      "cat": "mysteries",
+      "place": "Key Lento",
+      "x": 3077,
+      "y": 6445,
+      "text": "A man on a house deck near Donnie's caravan in southern Key Lento.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "At night",
+      "note": "Whether he can die is not confirmed."
+    },
+    {
+      "slug": "merman-shoeless-keys",
+      "title": "Merman",
+      "cat": "mysteries",
+      "place": "Shoeless Keys",
+      "x": 3286,
+      "y": 5783,
+      "text": "A merman on a small island in the Shoeless Keys. Ruin his stream and he gets aggressive.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "ufo-house-ambrosia",
+      "title": "UFO house",
+      "cat": "easter-eggs",
+      "place": "Ambrosia",
+      "x": 2935,
+      "y": 2628,
+      "text": "In west Ambrosia: climb the rear ladder of the house with the homemade space shuttle and sit in the chair.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "After 2 AM"
+    },
+    {
+      "slug": "mario-caps-paper-mill",
+      "title": "Super Mario caps",
+      "cat": "collectibles",
+      "place": "Moreau",
+      "x": 2777,
+      "y": 1123,
+      "text": "Jump into the hidden block under the ruins of the Lawton Co. Paper Mill. Reward: a \"J\" cap for Jason and an \"L\" cap for Lucia.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        },
+        {
+          "name": "Playday",
+          "url": "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "christine-north-leonard",
+      "title": "Christine (Stephen King)",
+      "cat": "cars",
+      "place": "North Leonard County",
+      "x": 3309,
+      "y": 1774,
+      "text": "A farmhouse garage holds an Albany Driveshaft Devanity with red headlights.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "toretto-chevelle-capri",
+      "title": "Dom Toretto's Chevelle",
+      "cat": "cars",
+      "place": "Capri",
+      "x": 1370,
+      "y": 3975,
+      "text": "A Declasse '74 Vamos in a garage in west Capri.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "liberty-city-postcard",
+      "title": "Liberty City postcard",
+      "cat": "easter-eggs",
+      "place": "Starlet Motel",
+      "x": 2006,
+      "y": 2717,
+      "text": "A postcard of Liberty City on shelf 107 in the Starlet Motel reception, east of Port Gellhorn.",
+      "sources": [
+        {
+          "name": "Khel Now",
+          "url": "https://khelnow.com/gaming/gta-6-liberty-city-easter-egg-gta-7-202612"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "Chapter 2",
+      "note": "Spotted by fans; one source."
+    },
+    {
+      "slug": "apollo-aggregates-loot",
+      "title": "Apollo Aggregates loot",
+      "cat": "weapons",
+      "place": "Near Hamlet",
+      "x": 3092,
+      "y": 5150,
+      "text": "Red warehouse near Hamlet: a Type 9, a Duke 556, and a safe with a silver Leroy Rook card (one pawn sale paid $6,000).",
+      "sources": [
+        {
+          "name": "GTA-Xtreme",
+          "url": "https://www.gta-xtreme.com/en/gta-6-loot-locations"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "manatee-motel-loot",
+      "title": "Manatee Motel loot",
+      "cat": "weapons",
+      "place": "South of Hamlet",
+      "x": 3039,
+      "y": 5308,
+      "text": "Kingfishers Laird 350 in the weapon case beside the next room, and a black safe by the first-aid supplies.",
+      "sources": [
+        {
+          "name": "GTA-Xtreme",
+          "url": "https://www.gta-xtreme.com/en/gta-6-loot-locations"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "palmer-fishing-warehouse",
+      "title": "Gold KZ-59 at Palmer Fishing",
+      "cat": "weapons",
+      "place": "Bobcat Key",
+      "x": 1692,
+      "y": 4851,
+      "text": "Palmer Fishing Warehouse: gold La Polilla Negra KZ-59 opposite the upstairs safe. Ground-floor computer code 1886.",
+      "sources": [
+        {
+          "name": "GTA-Xtreme",
+          "url": "https://www.gta-xtreme.com/en/gta-6-loot-locations"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "trailer-bunker-balsero",
+      "title": "Trailer bunker",
+      "cat": "weapons",
+      "place": "Balsero",
+      "x": 3167,
+      "y": 3758,
+      "text": "Across from Griffin Shooting Range: a hatch in the blue trailer's kitchen floor. Hauners H-AT launcher and a Conspiracist Type 9.",
+      "sources": [
+        {
+          "name": "GTA-Xtreme",
+          "url": "https://www.gta-xtreme.com/en/gta-6-loot-locations"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "the-vault-secret-radio",
+      "title": "The Vault secret radio",
+      "cat": "collectibles",
+      "place": "Downtown",
+      "x": 3855,
+      "y": 4042,
+      "text": "At The Vault nightclub, scan the red gas-mask poster \"OUR SECRET IS SAFE\" to unlock a secret radio station.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        },
+        {
+          "name": "Everything Edinburgh",
+          "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-features/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "sniper-of-la-perle-radio",
+      "title": "The Sniper of La Perle",
+      "cat": "collectibles",
+      "place": "La Perle",
+      "x": 3758,
+      "y": 3414,
+      "text": "Four flyers around La Perle (Drip Drops, Twa Ponya Tattoo, Aunt Zola's Soul Food, Jack of Hearts studio) unlock a radio show.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        },
+        {
+          "name": "Everything Edinburgh",
+          "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-features/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "note": "One source says the flyers are spread over La Perle and Crosstown; the Jack of Hearts one needs Chapter 3."
+    },
+    {
+      "slug": "final-flush-corsair-key",
+      "title": "Final Flush",
+      "cat": "mysteries",
+      "place": "Corsair Key",
+      "x": 3698,
+      "y": 5615,
+      "text": "Scan the \"No Flusher\" poster in the public restroom with WAiNK. Reward: permanent extra Stamina.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        },
+        {
+          "name": "Playday",
+          "url": "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "Chapter 1"
+    },
+    {
+      "slug": "mushroom-maze-tallaloko",
+      "title": "Mushroom maze (\"Backrooms\")",
+      "cat": "mysteries",
+      "place": "Lake Tallaloko",
+      "x": 3511,
+      "y": 1482,
+      "text": "A shipping container with an eyed box on the southeast shore. Reward: permanent extra Stamina.",
+      "sources": [
+        {
+          "name": "ConquestCapped",
+          "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-07",
+      "when": "Chapter 1"
     }
   ],
   "credit": "Map © Rockstar Games",

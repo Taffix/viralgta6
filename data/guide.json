@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "sources": {
     "OL": {
       "name": "Outputlag",
@@ -16,6 +16,30 @@
     "U7": {
       "name": "U7BUY",
       "url": "https://www.u7buy.com/blog/gta-6-beginners-guide/"
+    },
+    "CB": {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/beginner-tips/"
+    },
+    "CE": {
+      "name": "ConquestCapped",
+      "url": "https://conquestcapped.com/guides/gta-6/easter-eggs/"
+    },
+    "MJ": {
+      "name": "Mejoress",
+      "url": "https://mejoress.com/gta-6-essential-tips-and-tricks-cash-heat-cars-and-hidden-controls/"
+    },
+    "EE": {
+      "name": "Everything Edinburgh",
+      "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-features/"
+    },
+    "MM": {
+      "name": "MMOexp",
+      "url": "https://www.mmoexp.com/News/gta-6-tips-33-hidden-mechanics-you-might-miss.html"
+    },
+    "GX": {
+      "name": "GTA-Xtreme",
+      "url": "https://www.gta-xtreme.com/en/gta-6-loot-locations"
     }
   },
   "categories": [
@@ -63,6 +87,32 @@
           "g": "Keep your money"
         },
         {
+          "t": "Pocket cash tops out at $20,000",
+          "d": "Each character can carry up to $20,000. When one is full, let the other one loot.",
+          "s": [
+            "MJ",
+            "EE",
+            "MM"
+          ],
+          "g": "Keep your money"
+        },
+        {
+          "t": "Keep about $500 on you",
+          "d": "Enough for ammo, armour and rides. Bank the rest.",
+          "s": [
+            "CB"
+          ],
+          "g": "Keep your money"
+        },
+        {
+          "t": "Fill the Family Savings",
+          "d": "The first $5,000 milestone pays an interest bonus. Deposits are one-way, and the best ending needs $2,000,000 in it before the finale.",
+          "s": [
+            "CB"
+          ],
+          "g": "Keep your money"
+        },
+        {
           "t": "Treasure diving with Kenton",
           "d": "Visit Kenton in Key Lento to unlock diving. Wrecks show as purple chest icons on the map.",
           "s": [
@@ -106,6 +156,38 @@
           "g": "Make money"
         },
         {
+          "t": "Sell to Donnie before Swamped",
+          "d": "Donnie's drop-off closes after the mission Swamped, and Brian pays less.",
+          "s": [
+            "CB"
+          ],
+          "g": "Make money"
+        },
+        {
+          "t": "Grab all four Lost Drugs",
+          "d": "In Chapter 1 the four packages are worth about $900 each. Two duffel bags hold them all.",
+          "s": [
+            "CB"
+          ],
+          "g": "Make money"
+        },
+        {
+          "t": "Sell meteorites and crash cargo",
+          "d": "A smoking crater holds a rock you can sell at a pawn shop. Cargo from plane crashes sells at Brian's Lockup. Watch for sharks near the boats.",
+          "s": [
+            "CB"
+          ],
+          "g": "Make money"
+        },
+        {
+          "t": "Pawn your cards",
+          "d": "Collectible cards sell at a pawn shop and still count toward the collection.",
+          "s": [
+            "GX"
+          ],
+          "g": "Make money"
+        },
+        {
           "t": "Use the snap gun",
           "d": "A snap gun opens many back doors without setting off the alarm.",
           "s": [
@@ -118,6 +200,31 @@
           "d": "Each character carries two bags. Vans and trucks hold up to eight in the trunk, motorcycles none. Die with full bags and you lose them.",
           "s": [
             "RB"
+          ],
+          "g": "Robberies"
+        },
+        {
+          "t": "Three safe codes",
+          "d": "Brooks Boatworks upstairs office: 6823 (the wall map upstairs shows all three). La Cascara Motel: 6969. Kingpin Bowling: 0300, keep the zero.",
+          "s": [
+            "GX"
+          ],
+          "g": "Robberies"
+        },
+        {
+          "t": "Rip out an ATM",
+          "d": "Fit a tow hook at a Mod Shop (Bodywork) and hook an outdoor ATM.",
+          "s": [
+            "EE"
+          ],
+          "g": "Robberies",
+          "n": "Guides disagree on when it unlocks: some say after Yasmani's jewelry jobs in Chapter 3, others much earlier."
+        },
+        {
+          "t": "Yellow SCOOP containers wait",
+          "d": "They need the Cut-Off Tool from the story and can't be opened in Chapter 1.",
+          "s": [
+            "MJ"
           ],
           "g": "Robberies"
         }
@@ -171,6 +278,38 @@
           "g": "Buying & keeping guns"
         },
         {
+          "t": "Yellow guns are yours",
+          "d": "Yellow weapons are unique variants and stay yours when you pick them up. Gold minimap icons mark free ones.",
+          "s": [
+            "CB"
+          ],
+          "g": "Buying & keeping guns"
+        },
+        {
+          "t": "Restock from the floor",
+          "d": "Ammo caps at a few hundred rounds per gun. Walk over dropped ammo and bodies to top up.",
+          "s": [
+            "CB"
+          ],
+          "g": "Buying & keeping guns"
+        },
+        {
+          "t": "Long and short loadouts",
+          "d": "Long guns get blocked up close. Keep one setup for range and one for rooms.",
+          "s": [
+            "MM"
+          ],
+          "g": "Buying & keeping guns"
+        },
+        {
+          "t": "Don't drop guns in a gun store",
+          "d": "It angers the staff.",
+          "s": [
+            "MM"
+          ],
+          "g": "Buying & keeping guns"
+        },
+        {
           "t": "Aim for head or heart",
           "d": "Head and heart hits kill, limb hits injure. A red hit marker means a kill, yellow means injured.",
           "s": [
@@ -202,6 +341,46 @@
             "RB"
           ],
           "g": "In a fight"
+        },
+        {
+          "t": "Read the hit marker",
+          "d": "White: hit, still fighting. Yellow: down. Red: killed.",
+          "s": [
+            "CB"
+          ],
+          "g": "In a fight"
+        },
+        {
+          "t": "Tag enemies",
+          "d": "Aim at them or use binoculars. The marker shows through walls.",
+          "s": [
+            "CB"
+          ],
+          "g": "In a fight"
+        },
+        {
+          "t": "Try the roof",
+          "d": "Many compounds have a roof hatch for a quiet way in.",
+          "s": [
+            "CB"
+          ],
+          "g": "In a fight"
+        },
+        {
+          "t": "Deal with guard dogs",
+          "d": "Shoot the ground next to them, or distract them with pet snacks from any convenience store.",
+          "s": [
+            "CB"
+          ],
+          "g": "In a fight"
+        },
+        {
+          "t": "Carry Zombix and armour",
+          "d": "You can carry up to five Zombix. Body armour costs about $250 at Ammu-Nation and works as a second health bar. Police car trunks often hold spare armour.",
+          "s": [
+            "CB"
+          ],
+          "g": "Stay alive"
         }
       ]
     },
@@ -248,6 +427,23 @@
           "g": "Before you steal"
         },
         {
+          "t": "Compare cars with the hood open",
+          "d": "Open the hood and walk to another car to compare its stats.",
+          "s": [
+            "MM"
+          ],
+          "g": "Before you steal"
+        },
+        {
+          "t": "Moses unlocks the Slim Jim",
+          "d": "In Chapter 2, Moses unlocks the Slim Jim for older locked cars. He pays more for clean paint.",
+          "s": [
+            "CB",
+            "MJ"
+          ],
+          "g": "Before you steal"
+        },
+        {
           "t": "Register cars to keep them",
           "d": "Register a car at Pay 'n' Spray; the worse the car, the cheaper the fee. Registered cars can be called with the Scooter Bros app.",
           "s": [
@@ -287,6 +483,56 @@
             "OL"
           ],
           "g": "Keeping a car"
+        },
+        {
+          "t": "Check fuel and damage",
+          "d": "Press down on the D-pad while driving. Cars run dry: refuel at a pump or charge an EV at a charging station.",
+          "s": [
+            "CB"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Where to repair",
+          "d": "Pay 'n' Spray repairs and repaints. Mod shops do a full repair plus upgrades. The gas station option only fixes part of it.",
+          "s": [
+            "CB"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Leave the engine running",
+          "d": "Double-tap Triangle / Y when you get out.",
+          "s": [
+            "CB",
+            "MJ",
+            "MM"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Tolls are $5",
+          "d": "Not in a stolen car or a friend's car.",
+          "s": [
+            "CB"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Watch for leaking fuel",
+          "d": "Heavy crashes can make a car leak fuel, which can catch fire and explode, often mid-chase.",
+          "s": [
+            "MM"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Planes have limits",
+          "d": "Small planes sit at trailer parks, military sites and on the coast near Capri. A stolen plane brings military jets, and flying past the map edge ends in engine failure.",
+          "s": [
+            "MM"
+          ],
+          "g": "On the road"
         }
       ]
     },
@@ -339,6 +585,14 @@
           "g": "Before the job"
         },
         {
+          "t": "Camera or cloud",
+          "d": "A camera icon means local CCTV: destroy the storage to clear it. A cloud icon can't be wiped, so just leave.",
+          "s": [
+            "MJ"
+          ],
+          "g": "Before the job"
+        },
+        {
           "t": "Break line of sight",
           "d": "Lose them, leave the search area and stay away for a while. Police may keep watching an area where you were identified.",
           "s": [
@@ -360,6 +614,47 @@
           "d": "A police helicopter retreats after taking enough hits; the pilot says so over the radio.",
           "s": [
             "RB"
+          ],
+          "g": "When they're after you"
+        },
+        {
+          "t": "Blue or red search zone",
+          "d": "Blue means police don't know it was you, red means they do. Stay far from the centre.",
+          "s": [
+            "CB"
+          ],
+          "g": "When they're after you"
+        },
+        {
+          "t": "Fresh paint clears a car",
+          "d": "A respray clears the car's heat if nobody sees you drive in. Heat also fades on its own out of sight.",
+          "s": [
+            "CB"
+          ],
+          "g": "When they're after you"
+        },
+        {
+          "t": "Talk your way out",
+          "d": "For a minor one-star incident, holster, walk up to the officer and hold L2 / LT to Defuse.",
+          "s": [
+            "MJ",
+            "CB"
+          ],
+          "g": "When they're after you"
+        },
+        {
+          "t": "Water won't save you",
+          "d": "Diving in doesn't clear your wanted level. It only breaks line of sight for a moment.",
+          "s": [
+            "CE"
+          ],
+          "g": "When they're after you"
+        },
+        {
+          "t": "Getting busted costs your car",
+          "d": "The car you were in is impounded and a small fee comes off BuckMe.",
+          "s": [
+            "MJ"
           ],
           "g": "When they're after you"
         }
@@ -400,6 +695,55 @@
           "d": "In Hey Arnold! you decide to kill or spare Arnold. It weighs on your criminal profile.",
           "s": [
             "OL"
+          ],
+          "g": "Don't miss"
+        },
+        {
+          "t": "Retry Checkpoint",
+          "d": "Pause and pick Retry Checkpoint during a story mission after a wrong turn or an accidental kill.",
+          "s": [
+            "MJ"
+          ],
+          "g": "Don't miss"
+        },
+        {
+          "t": "Open Donnie's trunk",
+          "d": "Before the mission Don Gone, open the trunk of Donnie's car for his H&L .38 revolver.",
+          "s": [
+            "CB"
+          ],
+          "g": "Don't miss"
+        },
+        {
+          "t": "Give Cal a ride",
+          "d": "At the start of Swamped, drive Cal home to unlock the Rusty Anchor T-shirt and cap.",
+          "s": [
+            "CB"
+          ],
+          "g": "Don't miss"
+        },
+        {
+          "t": "Grab Mandy's cigars",
+          "d": "Pick up the box Mandy throws during Pipework.",
+          "s": [
+            "CB"
+          ],
+          "g": "Don't miss"
+        },
+        {
+          "t": "Lucia's necklace is missable",
+          "d": "The custom necklace from Lucia's homecoming errands is gone if you skip it. Siren's Chest in Key Lento sells one for $475 before you pick her up from prison.",
+          "s": [
+            "CB",
+            "CE"
+          ],
+          "g": "Don't miss"
+        },
+        {
+          "t": "Rescue the old house stash",
+          "d": "In Chapter 2 the floorboard stash at Jason's old house still holds the $5,000 Rainy Day Fund and the Photos. Let Lucia take the Photos for a relationship boost.",
+          "s": [
+            "CB"
           ],
           "g": "Don't miss"
         },
@@ -453,6 +797,14 @@
           "g": "Settings & saving"
         },
         {
+          "t": "Fast walk and aim assist",
+          "d": "Set fast walk as your default walking speed, and Aim Assist Strength to 4 until you buy sights.",
+          "s": [
+            "MJ"
+          ],
+          "g": "Settings & saving"
+        },
+        {
           "t": "Focus Mode spots loot",
           "d": "Click L3 + R3: enemies light up red, interactables yellow, cash green. Doors show white (enterable) or red (alarmed), and notes with safe codes show through walls.",
           "s": [
@@ -475,6 +827,31 @@
           "d": "Press up on the D-pad to see the time. Shops close at night; sleep at Jason's house to skip ahead.",
           "s": [
             "RB"
+          ],
+          "g": "Finding things"
+        },
+        {
+          "t": "Fly to clear the map",
+          "d": "The map stays foggy until you have been there. Flying clears it fastest.",
+          "s": [
+            "CB",
+            "MM"
+          ],
+          "g": "Finding things"
+        },
+        {
+          "t": "Follow the noise",
+          "d": "Loud noises and garage-sale signs lead to random encounters. Use Focus to find the sound.",
+          "s": [
+            "CB"
+          ],
+          "g": "Finding things"
+        },
+        {
+          "t": "Read Snapmatic",
+          "d": "Posts can mark places and robbery leads on your map.",
+          "s": [
+            "CB"
           ],
           "g": "Finding things"
         },
@@ -509,6 +886,40 @@
           "d": "Give a stash bag to your partner: right on the D-pad, then Circle / B.",
           "s": [
             "RB"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Hand the wheel over",
+          "d": "Hold right on the D-pad, then press Cross / A near a car to let your partner drive.",
+          "s": [
+            "MJ"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Auto-drive",
+          "d": "Set a waypoint, hold down on the D-pad, press Options / Menu for Cinematic mode, then hold Circle / B.",
+          "s": [
+            "CB",
+            "MJ"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Radio and car controls",
+          "d": "Hold left on the D-pad for the radio wheel; push the right stick up for lights, trunk, windows and roof. Double-tap to mute the radio.",
+          "s": [
+            "CB",
+            "MJ"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Duck in your seat",
+          "d": "Hold Circle / B while sitting to hide your face from patrols.",
+          "s": [
+            "MJ"
           ],
           "g": "Getting around"
         }
@@ -572,6 +983,22 @@
           "g": "Training"
         },
         {
+          "t": "Choose who finishes an egg",
+          "d": "Permanent stat boosts from easter eggs go to the character who finishes it.",
+          "s": [
+            "CB"
+          ],
+          "g": "Training"
+        },
+        {
+          "t": "Apple and water",
+          "d": "Together they buff all three bars. Food at a safehouse is free.",
+          "s": [
+            "CB"
+          ],
+          "g": "Training"
+        },
+        {
           "t": "Watch your profile",
           "d": "Five tiers: Professional, Hardened, Violent, Psycho and Irredeemable. At Psycho you can't surrender, and Irredeemable is permanent.",
           "s": [
@@ -594,6 +1021,14 @@
           "d": "Four free house repairs (steps, roof, railing, wall) improve Jason and Lucia's relationship.",
           "s": [
             "OL"
+          ],
+          "g": "Profile & relationship"
+        },
+        {
+          "t": "Four relationship levels",
+          "d": "From Running on Empty to Hot Together. Check it with right on the D-pad. Time together, hugs, dancing and gifts help; ignored texts and leaving them behind hurt.",
+          "s": [
+            "CB"
           ],
           "g": "Profile & relationship"
         }
