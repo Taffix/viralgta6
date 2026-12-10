@@ -63,6 +63,10 @@ a{color:inherit}
 .tabs button[aria-pressed=true]{color:#fff;background:rgba(47,243,224,.08);box-shadow:inset 0 -3px 0 var(--teal),0 6px 14px -8px var(--teal)}
 .tabs button svg{width:18px;height:18px}
 .top .sp{flex:1}
+.vcount{margin-left:auto;display:none;align-items:center;gap:7px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.5px;text-transform:uppercase;color:#bfeee9;padding:6px 13px;border-radius:999px;border:1px solid rgba(47,243,224,.45);background:rgba(47,243,224,.08);white-space:nowrap;flex:none}
+.vcount.on{display:inline-flex}.vcount b{font-weight:700;font-size:16px;color:#fff;font-variant-numeric:tabular-nums}.vcount svg{width:17px;height:17px;color:#2ff3e0}
+@media (max-width:760px){.vcount{padding:5px 10px;font-size:13px}.vcount span{display:none}}
+
 .tbtn{font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:.6px;text-transform:uppercase;padding:10px 16px;border-radius:4px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .tbtn.ghost{border:1.5px solid var(--teal);color:#dffffb;box-shadow:0 0 12px -3px var(--teal),inset 0 0 10px -4px var(--teal)}
 .tbtn.hot{background:linear-gradient(90deg,var(--pink),var(--orange));color:#1a0820;box-shadow:0 0 18px -4px var(--pink)}
@@ -512,6 +516,7 @@ body.public .tabbar{grid-template-columns:repeat(4,1fr)}
     <a class="nav-home" href="/"><svg><use href="#i-all"/></svg><span>Viral now</span></a>
   </nav>
   <div class="sp"></div>
+  <div class="vcount" id="vcount" title="Total visitors since launch (each visitor counted once per day)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg><b>0</b><span>visitors</span></div>
   <button class="tbtn ghost" data-open="settings"><svg><use href="#i-gear"/></svg>Settings</button>
   <button class="tbtn hot" data-open="add"><svg><use href="#i-plus"/></svg>Add video</button>
   <button class="icon-btn mobile-only" data-open="settings" aria-label="Settings"><svg><use href="#i-gear"/></svg></button>
@@ -1311,5 +1316,6 @@ Promise.all([loadDaily(), /^https?:$/.test(location.protocol) ? loadPromo() : nu
 </script>
 <script>/* privacy-friendly stats: no cookies, no IP stored. ?nostats once = this device is never counted */
 (function(){try{if(/[?&]nostats\b/.test(location.search))localStorage.setItem('vg-nostats','1');if(localStorage.getItem('vg-nostats'))return}catch(e){}if(!/^https?:$/.test(location.protocol)||/^(localhost|127\.)/.test(location.hostname))return;var d=JSON.stringify({p:location.pathname,r:document.referrer,w:screen.width});if(navigator.sendBeacon)navigator.sendBeacon('/s.php',d);else fetch('/s.php',{method:'POST',body:d,keepalive:true})})();</script>
+<script>fetch('/count.php').then(function(r){return r.json()}).then(function(c){var e=document.getElementById('vcount');if(!e||!c.visitors)return;e.querySelector('b').textContent=c.visitors.toLocaleString('en-US');e.classList.add('on')}).catch(function(){});</script>
 </body>
 </html>

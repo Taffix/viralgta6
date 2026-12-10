@@ -150,12 +150,16 @@ footer{border-top:1px solid var(--line);padding:22px clamp(16px,4vw,48px) 40px;c
 }
 @media (max-width:760px){:root{--top:56px}.brand{font-size:22px}.nav a{font-size:14px;padding:7px 9px}.hero{padding-top:26px}.cat summary{padding:14px 14px;gap:12px}.cat .ic{width:40px;height:40px;font-size:22px}.cat h2{font-size:22px}.groups{padding:4px 14px 14px}.top5{padding:16px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.vcount{margin-left:auto;display:none;align-items:center;gap:7px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.5px;text-transform:uppercase;color:#bfeee9;padding:6px 13px;border-radius:999px;border:1px solid rgba(47,243,224,.45);background:rgba(47,243,224,.08);white-space:nowrap;flex:none}
+.vcount.on{display:inline-flex}.vcount b{font-weight:700;font-size:16px;color:#fff;font-variant-numeric:tabular-nums}.vcount svg{width:17px;height:17px;color:#2ff3e0}
+@media (max-width:760px){.vcount{padding:5px 10px;font-size:13px}.vcount span{display:none}}
 </style>
 </head>
 <body>
 <header class="top">
   <a class="brand" href="/" aria-label="viralgta6.com home"><i>Viral</i><b>GTA6</b><small>.com</small></a>
   <nav class="nav" aria-label="Site"><a href="/">Viral now</a><a href="/secrets">Secrets</a><a href="/tips" aria-current="page">Tips</a><a href="/map">Map</a></nav>
+  <div class="vcount" id="vcount" title="Total visitors since launch (each visitor counted once per day)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg><b>0</b><span>visitors</span></div>
 </header>
 <div class="wrap">
   <div class="hero">
@@ -191,6 +195,7 @@ footer{border-top:1px solid var(--line);padding:22px clamp(16px,4vw,48px) 40px;c
 </script>
 <script>/* privacy-friendly stats: no cookies, no IP stored. ?nostats once = this device is never counted */
 (function(){try{if(/[?&]nostats\\b/.test(location.search))localStorage.setItem('vg-nostats','1');if(localStorage.getItem('vg-nostats'))return}catch(e){}if(!/^https?:$/.test(location.protocol)||/^(localhost|127\\.)/.test(location.hostname))return;var d=JSON.stringify({p:location.pathname,r:document.referrer,w:screen.width});if(navigator.sendBeacon)navigator.sendBeacon('/s.php',d);else fetch('/s.php',{method:'POST',body:d,keepalive:true})})();</script>
+<script>fetch('/count.php').then(function(r){return r.json()}).then(function(c){var e=document.getElementById('vcount');if(!e||!c.visitors)return;e.querySelector('b').textContent=c.visitors.toLocaleString('en-US');e.classList.add('on')}).catch(function(){});</script>
 </body>
 </html>
 `;
