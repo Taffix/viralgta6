@@ -1176,6 +1176,347 @@
       "approx": true,
       "added": "2026-12-07",
       "when": "Chapter 1"
+    },
+    {
+      "slug": "secret-garage-1010-salton",
+      "title": "1010 murals and secret garage",
+      "cat": "cars",
+      "place": "Salton",
+      "x": 3350,
+      "y": 4099,
+      "text": "Photograph the five 1010 murals in Vice City (two in Downtown, one each in Rockridge, Ocean Beach and Crosstown), then enter code 1010 at Southside Storage on the southern tip of Salton. Reward: a free 1010 Cheetah.",
+      "sources": [
+        {
+          "name": "Randy's Wishlist",
+          "url": "https://randywishlist.com/secrets"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "tallaloko-ritual-room",
+      "title": "Tallaloko ritual room",
+      "cat": "mysteries",
+      "place": "Lake Tallaloko",
+      "x": 3361,
+      "y": 1392,
+      "text": "Follow-up to the Manifest Canyon monument. Photograph Zanda Burg's email at the sunken Burg station (safe 80085) and Marcus Fielding's at the Poppers store in Watson Bay. The four horse symbols give keypad code 7304 at Evergreen Cabin on the west shore. Reward: a $67,200 jewellery lockbox and the Tallaloko Knife.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        },
+        {
+          "name": "Mobsters Daily",
+          "url": "https://mobstersdaily.com/blogs/articles/gta-6-secret-underground-locations-guide"
+        },
+        {
+          "name": "Vice City Times",
+          "url": "https://vicecitytimes.com/news/gta-6-easter-eggs-found-so-far/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10",
+      "when": "After Chapter 2, at night"
+    },
+    {
+      "slug": "nancys-garage-manifest-canyon",
+      "title": "Nancy's garage",
+      "cat": "cars",
+      "place": "Manifest Canyon",
+      "x": 1984,
+      "y": 2115,
+      "text": "Starts at the cell-tower hut in Manifest Canyon. Leave after the warning, wait a few in-game days, read code 6156 on the computer note and open the green garage by a waterfront house northeast of Grayson. Reward: a white Canis Crawler.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "EZG",
+          "url": "https://ezg.com/blog/gta-6-secrets-creepy-mysteries-hidden-locations"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10",
+      "note": "Guides say to wait 2 or 4 in-game days."
+    },
+    {
+      "slug": "pixel-elegy-capri",
+      "title": "Pixel Elegy (Skyline)",
+      "cat": "cars",
+      "place": "Capri",
+      "x": 1415,
+      "y": 4061,
+      "text": "A yellow container at the Capri construction yard near the long pier. Clear the way with the yard bulldozer and cut the lock with the Cut-Off Tool.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10",
+      "when": "Chapter 3 or later"
+    },
+    {
+      "slug": "ghosts-exposed-parkland-capri",
+      "title": "Ghosts Exposed Parkland",
+      "cat": "cars",
+      "place": "Capri",
+      "x": 1497,
+      "y": 3960,
+      "text": "A Ghostbusters-style station wagon, unlocked in the driveway of the house with a giant skeleton on the roof on Fortuna Street. Also unlocks the \"Spooked Out\" livery at Vice Vinyl.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "jurassic-explorer-millport",
+      "title": "Jurassic Park Explorer",
+      "cat": "cars",
+      "place": "Millport",
+      "x": 3556,
+      "y": 1617,
+      "text": "A yellow and green off-roader with plate RAWWRR on the front lawn of a single-storey house. It is locked: use a Slim Jim or break a window.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "tonys-car-waxman-island",
+      "title": "Tony's car",
+      "cat": "cars",
+      "place": "Waxman Island",
+      "x": 4248,
+      "y": 3998,
+      "text": "A red Albany Manana convertible near The Savannah restaurant on the southeast side. No tracker, so you can register it. Red Hawaiian shirt in the trunk.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "selkie-hole-emerald-springs",
+      "title": "Selkie Hole",
+      "cat": "weapons",
+      "place": "Emerald Springs",
+      "x": 2373,
+      "y": 3114,
+      "text": "The blue pool on the western edge of Emerald Springs. Take the scuba gear and flashlight from the dive shack and follow the yellow rope north. Reward: the Explorer's Knife, a meteorite and a WAiNK scan.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "martha-and-lyle-bonanza",
+      "title": "Martha and Lyle",
+      "cat": "weapons",
+      "place": "Bonanza",
+      "x": 2527,
+      "y": 917,
+      "text": "Martha's Vamos sits in a shed in Bonanza (side door). Lyle's H&L .38 is in the trunk: take it before you register or sell the car. Martha's 1922 pistol is in the fireplace of the Outlaw's Cabin in Moreau, through a cellar hatch.",
+      "sources": [
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "room-115-big-day-motel",
+      "title": "Room 115",
+      "cat": "weapons",
+      "place": "US-35, north of Ambrosia",
+      "x": 2994,
+      "y": 2246,
+      "text": "Big Day Motel, room 115: a Stoner K17 MCD on the nightstand. Safe code 4242 is mumbled in the dialogue.",
+      "sources": [
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        },
+        {
+          "name": "GTA HowTo",
+          "url": "https://gtahowto.com/gta6/all-secret-rooms-and-hidden-loot-locations-in-gta-6"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "hogstars-warehouse-ambrosia",
+      "title": "Hogstars biker warehouse",
+      "cat": "weapons",
+      "place": "Ambrosia",
+      "x": 3013,
+      "y": 2673,
+      "text": "Cash, an office safe that needs no code, a shotgun you keep, and a Bravado Devil's Rope Gauntlet without a tracker in the garage.",
+      "sources": [
+        {
+          "name": "GTA HowTo",
+          "url": "https://gtahowto.com/gta6/all-secret-rooms-and-hidden-loot-locations-in-gta-6"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "washington-beach-ufo",
+      "title": "Washington Beach UFO",
+      "cat": "mysteries",
+      "place": "Washington Beach",
+      "x": 4641,
+      "y": 3256,
+      "text": "From the top deck of the car park next to the Aichi Condominiums on Northside Avenue, a UFO crosses the skyline at night. Three unique sniper rifles lie on the nearby roofs.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10",
+      "when": "At night"
+    },
+    {
+      "slug": "exploding-whale-capri",
+      "title": "Exploding whale",
+      "cat": "easter-eggs",
+      "place": "Beach north of Capri",
+      "x": 1280,
+      "y": 3503,
+      "text": "A whale carcass on the beach southwest of Gellhorn Raceway. Walk up to it or shoot it: it bursts and drops cocaine packets, sometimes a meteorite.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "carcer-city-signpost-shoeless",
+      "title": "Carcer City signpost",
+      "cat": "easter-eggs",
+      "place": "Shoeless Keys",
+      "x": 3226,
+      "y": 5809,
+      "text": "On a small island of the Shoeless Keys: walk past the rotting piano into the trees to find a Carcer City (Manhunt) signpost.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10",
+      "note": "Another guide reports a Liberty City signpost on the Permit Keys instead."
+    },
+    {
+      "slug": "undead-nightmare-painting-rialto",
+      "title": "Undead Nightmare painting",
+      "cat": "easter-eggs",
+      "place": "Rialto Islands",
+      "x": 4185,
+      "y": 3414,
+      "text": "The Ayauhteotl painting with the cursed jade mask, a Red Dead nod, in the garage of the northernmost building on the Rialto Islands.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "Vice City Times",
+          "url": "https://vicecitytimes.com/news/gta-6-easter-eggs-found-so-far/"
+        },
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "port-gellhorn-serial-killer",
+      "title": "Missing tourists",
+      "cat": "mysteries",
+      "place": "Port Gellhorn",
+      "x": 1565,
+      "y": 2620,
+      "text": "Missing-person posters at the Starlet Motel lead to the warehouse across from Moses' shop. Follow three clues and report three bodies.",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        },
+        {
+          "name": "Playday",
+          "url": "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10",
+      "when": "Chapter 2 or later",
+      "note": "One guide says it gives a big relationship boost, another says there is no reward."
+    },
+    {
+      "slug": "cherry-popper-truck-grassrivers",
+      "title": "Cherry Popper ice-cream truck",
+      "cat": "collectibles",
+      "place": "Grassrivers",
+      "x": 2396,
+      "y": 5053,
+      "text": "At Sweetbay Rd and Seabell Ave during the day. Gives a free T-shirt.",
+      "sources": [
+        {
+          "name": "GTA6info wiki",
+          "url": "https://gta6info.com/wiki/Easter_Eggs"
+        }
+      ],
+      "approx": true,
+      "added": "2026-12-10",
+      "when": "Daytime"
     }
   ],
   "credit": "Map © Rockstar Games",

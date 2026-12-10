@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "sources": {
     "OL": {
       "name": "Outputlag",
@@ -40,6 +40,30 @@
     "GX": {
       "name": "GTA-Xtreme",
       "url": "https://www.gta-xtreme.com/en/gta-6-loot-locations"
+    },
+    "K": {
+      "name": "OpenLeonida",
+      "url": "https://openleonida.com/guides/gta-vi-tips-tricks-hidden-features/"
+    },
+    "L": {
+      "name": "GTA-Zone",
+      "url": "https://gta-zone.com/news/gta-6-tips-and-tricks/"
+    },
+    "M": {
+      "name": "HeistVI",
+      "url": "https://heistvi.com/en/guides/gta-6-hidden-tips/"
+    },
+    "N": {
+      "name": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you"
+    },
+    "I": {
+      "name": "GTA6Art",
+      "url": "https://gta6art.com/blog/gta-6-hidden-locations-guide"
+    },
+    "A": {
+      "name": "GTASide",
+      "url": "https://gtaside.com/tips/gta6/easter-eggs/"
     }
   },
   "categories": [
@@ -188,6 +212,23 @@
           "g": "Make money"
         },
         {
+          "t": "Pick the right fence",
+          "d": "Yasmani in Little Cuba pays best for jewellery and marked bills; Tyrone takes narcotics. Letting your partner fence the loot pays a slightly smaller cut.",
+          "s": [
+            "L"
+          ],
+          "g": "Make money",
+          "n": "One guide says Donnie or Yasmani pay more for cocaine."
+        },
+        {
+          "t": "Pilot Pete's packages",
+          "d": "In Chapter 4, drop all 7 of Pilot Pete's packages within about 2 in-game hours for $20,000.",
+          "s": [
+            "M"
+          ],
+          "g": "Make money"
+        },
+        {
           "t": "Use the snap gun",
           "d": "A snap gun opens many back doors without setting off the alarm.",
           "s": [
@@ -225,6 +266,31 @@
           "d": "They need the Cut-Off Tool from the story and can't be opened in Chapter 1.",
           "s": [
             "MJ"
+          ],
+          "g": "Robberies"
+        },
+        {
+          "t": "Banks can wait",
+          "d": "Leave banks and loan stores until Chapter 3. Before you have the Dye Pack Jammer, their cash comes with dye packs.",
+          "s": [
+            "L"
+          ],
+          "g": "Robberies"
+        },
+        {
+          "t": "Blow the safe",
+          "d": "Any explosion opens a safe: a grenade, a propane tank or a rocket. No sticky bombs needed.",
+          "s": [
+            "L",
+            "M"
+          ],
+          "g": "Robberies"
+        },
+        {
+          "t": "Vans hold eight bags",
+          "d": "Vans and trucks fit up to 8 stash bags in the back. Motorbikes fit none.",
+          "s": [
+            "L"
           ],
           "g": "Robberies"
         }
@@ -310,6 +376,22 @@
           "g": "Buying & keeping guns"
         },
         {
+          "t": "Dropped guns come back",
+          "d": "Guns you own and drop go back to your trunk on their own.",
+          "s": [
+            "L"
+          ],
+          "g": "Buying & keeping guns"
+        },
+        {
+          "t": "Guns are shared, ammo is not",
+          "d": "Jason and Lucia share weapons, but not ammo, healing items or attachments. Check both before you switch.",
+          "s": [
+            "L"
+          ],
+          "g": "Buying & keeping guns"
+        },
+        {
           "t": "Aim for head or heart",
           "d": "Head and heart hits kill, limb hits injure. A red hit marker means a kill, yellow means injured.",
           "s": [
@@ -371,6 +453,22 @@
           "d": "Shoot the ground next to them, or distract them with pet snacks from any convenience store.",
           "s": [
             "CB"
+          ],
+          "g": "In a fight"
+        },
+        {
+          "t": "Shoot the yellow spots",
+          "d": "In Focus, yellow spots on arms and legs are wound targets. A leg shot stops someone running without killing them and keeps your profile clean.",
+          "s": [
+            "K"
+          ],
+          "g": "In a fight"
+        },
+        {
+          "t": "Whistle, grab, knock out",
+          "d": "With no gun out, hold L2 to whistle a guard over, hold R2 to grab him, then tap Square.",
+          "s": [
+            "K"
           ],
           "g": "In a fight"
         },
@@ -533,6 +631,57 @@
             "MM"
           ],
           "g": "On the road"
+        },
+        {
+          "t": "Flip a car back",
+          "d": "Click L3 next to it and hold Square. It fails on heavy cars, steep slopes or with no stamina left, so cardio helps.",
+          "s": [
+            "K",
+            "L"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Push a beached jet ski",
+          "d": "Stand behind it and use L1.",
+          "s": [
+            "L"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Three camera distances",
+          "d": "Hold down on the D-pad and press Square to cycle the chase camera. There is no first-person driving.",
+          "s": [
+            "K"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Feel the speed limit",
+          "d": "With adaptive-trigger resistance on, the first resistance point on R2 is the speed limit.",
+          "s": [
+            "N"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Two-car getaway",
+          "d": "Hold right + Cross to let your partner drive. In a second car, hold right + Square and they follow you.",
+          "s": [
+            "N"
+          ],
+          "g": "On the road"
+        },
+        {
+          "t": "Doors and kicks",
+          "d": "Square while driving swings the door into people. On a motorbike it is a kick.",
+          "s": [
+            "L",
+            "M",
+            "N"
+          ],
+          "g": "On the road"
         }
       ]
     },
@@ -657,6 +806,23 @@
             "MJ"
           ],
           "g": "When they're after you"
+        },
+        {
+          "t": "Duck in a parked car",
+          "d": "If police know you but not your car, park somewhere quiet and hold Circle to duck.",
+          "s": [
+            "K",
+            "N"
+          ],
+          "g": "When they're after you"
+        },
+        {
+          "t": "Split up",
+          "d": "When you are both wanted, hold right + Triangle to send Jason and Lucia different ways.",
+          "s": [
+            "K"
+          ],
+          "g": "When they're after you"
         }
       ]
     },
@@ -748,6 +914,15 @@
           "g": "Don't miss"
         },
         {
+          "t": "Each chapter moves house",
+          "d": "Every chapter moves you to a new safehouse with no way back, and Jason's house closes after Chapter 1. Read and grab what is there early.",
+          "s": [
+            "L",
+            "A"
+          ],
+          "g": "Don't miss"
+        },
+        {
           "t": "Breakfast Run unlocks switching",
           "d": "After Breakfast Run you can switch freely between Jason and Lucia.",
           "s": [
@@ -769,6 +944,30 @@
           "d": "Invite your partner with Triangle / Y on the job's map icon.",
           "s": [
             "RB"
+          ],
+          "g": "What unlocks when"
+        },
+        {
+          "t": "Invite your partner",
+          "d": "Hover over a mission or activity icon on the map to invite your partner along.",
+          "s": [
+            "K"
+          ],
+          "g": "What unlocks when"
+        },
+        {
+          "t": "Flyers give leads",
+          "d": "Magazines and flyers can add contacts or fishing spots. Up + Square opens phone reminders that lead to side missions.",
+          "s": [
+            "L"
+          ],
+          "g": "What unlocks when"
+        },
+        {
+          "t": "Cheats after the story",
+          "d": "61 cheats appear under Progress > Cheats once the story is done. Using one turns off saving and trophies.",
+          "s": [
+            "L"
           ],
           "g": "What unlocks when"
         }
@@ -856,6 +1055,15 @@
           "g": "Finding things"
         },
         {
+          "t": "Look around in first person",
+          "d": "Stand still and hold L2 + R3. R2 zooms in.",
+          "s": [
+            "K",
+            "N"
+          ],
+          "g": "Finding things"
+        },
+        {
           "t": "No fast travel",
           "d": "Call Paradise Taxi, take buses and trains, or switch characters, which is the cheapest way to travel.",
           "s": [
@@ -920,6 +1128,41 @@
           "d": "Hold Circle / B while sitting to hide your face from patrols.",
           "s": [
             "MJ"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Buses and trains are free",
+          "d": "They run on a timetable. In a RydeMe you can tip $5, up to twice, to make the driver hurry.",
+          "s": [
+            "L",
+            "K"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Sit in the back",
+          "d": "Hold Triangle to take the back seat when your partner is with you.",
+          "s": [
+            "N"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Swim faster",
+          "d": "Click the left stick to swim faster, twice for full speed. Underwater you use lung capacity, not stamina.",
+          "s": [
+            "L",
+            "M"
+          ],
+          "g": "Getting around"
+        },
+        {
+          "t": "Sit or lean anywhere",
+          "d": "Hold Circle near a wall, bench or railing.",
+          "s": [
+            "K",
+            "N"
           ],
           "g": "Getting around"
         }
@@ -995,6 +1238,22 @@
           "d": "Together they buff all three bars. Food at a safehouse is free.",
           "s": [
             "CB"
+          ],
+          "g": "Training"
+        },
+        {
+          "t": "Eat on the move",
+          "d": "Food and drink boost health, stamina and Focus, and work while you walk.",
+          "s": [
+            "K"
+          ],
+          "g": "Training"
+        },
+        {
+          "t": "Train together",
+          "d": "Go to the gym as a pair: both characters get the gains.",
+          "s": [
+            "L"
           ],
           "g": "Training"
         },
